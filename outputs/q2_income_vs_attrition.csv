@@ -1,0 +1,22 @@
+JobRole,Department,Attrition,AvgIncome,RoleAvgIncome,IncomeVsRoleAvg,Employees,AvgIncomePercentile
+Healthcare Representative,Research & Development,No,7454.0,7529.0,-75.0,122,48.9
+Healthcare Representative,Research & Development,Yes,8548.0,7529.0,1019.0,9,63.9
+Human Resources,Human Resources,No,4392.0,4236.0,156.0,40,54.0
+Human Resources,Human Resources,Yes,3716.0,4236.0,-520.0,12,36.6
+Laboratory Technician,Research & Development,No,3337.0,3237.0,100.0,197,52.5
+Laboratory Technician,Research & Development,Yes,2919.0,3237.0,-318.0,62,42.1
+Manager,Human Resources,No,18089.0,17182.0,907.0,11,61.5
+Manager,Research & Development,No,17249.0,17182.0,68.0,51,51.3
+Manager,Sales,No,16853.0,17182.0,-329.0,35,43.8
+Manager,Research & Development,Yes,15106.0,17182.0,-2076.0,3,37.0
+Manager,Sales,Yes,19335.0,17182.0,2153.0,2,81.2
+Manufacturing Director,Research & Development,No,7290.0,7295.0,-5.0,135,50.0
+Manufacturing Director,Research & Development,Yes,7366.0,7295.0,70.0,10,50.1
+Research Director,Research & Development,No,15947.0,16034.0,-86.0,78,49.0
+Research Director,Research & Development,Yes,19396.0,16034.0,3362.0,2,88.0
+Research Scientist,Research & Development,No,3328.0,3240.0,88.0,245,52.3
+Research Scientist,Research & Development,Yes,2780.0,3240.0,-460.0,47,37.6
+Sales Executive,Sales,No,6805.0,6924.0,-120.0,269,48.6
+Sales Executive,Sales,Yes,7489.0,6924.0,565.0,57,56.5
+Sales Representative,Sales,No,2798.0,2626.0,172.0,50,55.7
+Sales Representative,Sales,Yes,2365.0,2626.0,-261.0,33,41.3

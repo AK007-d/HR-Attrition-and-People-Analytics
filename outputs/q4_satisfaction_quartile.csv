@@ -1,0 +1,5 @@
+SatQuartile,MinSat,MaxSat,Total,Churned,AttritionRate,AvgIncome,RiskRank
+1,1.0,2.5,368,92,25.0,6260.0,1
+2,2.5,2.75,368,55,14.9,6506.0,2
+3,2.75,3.0,367,51,13.9,6816.0,3
+4,3.0,4.0,367,39,10.6,6430.0,4

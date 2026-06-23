@@ -1,0 +1,4 @@
+Department,Total_Employees,Overtime_Workers,Overtime_Pct,Attrition_With_OT,Attrition_Without_OT,AvgSat_OT,AvgSat_No_OT
+Sales,446,128,28.7,37.5,13.8,2.82,2.7
+Human Resources,63,17,27.0,29.4,15.2,2.81,2.76
+Research & Development,961,271,28.2,27.3,8.6,2.77,2.71

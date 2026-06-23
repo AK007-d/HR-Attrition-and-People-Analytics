@@ -1,0 +1,21 @@
+Category,Total,Churned,AttritionRate,Dimension
+0_New (0-1 yrs),215,75,34.9,Tenure Band
+1_Early (2-3 yrs),255,47,18.4,Tenure Band
+2_Mid (4-7 yrs),472,60,12.7,Tenure Band
+3_Senior (8-15 yrs),390,42,10.8,Tenure Band
+4_Veteran (15+ yrs),138,13,9.4,Tenure Band
+25-34,554,112,20.2,Age Band
+35-44,505,51,10.1,Age Band
+45-54,245,25,10.2,Age Band
+55+,69,11,15.9,Age Band
+Under 25,97,38,39.2,Age Band
+High,368,38,10.3,Income Band
+Low,369,108,29.3,Income Band
+Mid-High,367,39,10.6,Income Band
+Mid-Low,366,52,14.2,Income Band
+High,147,14,9.5,Satisfaction Tier
+Low,362,91,25.1,Satisfaction Tier
+Medium,961,132,13.7,Satisfaction Tier
+Non-Travel,150,12,8.0,Business Travel
+Travel_Frequently,277,69,24.9,Business Travel
+Travel_Rarely,1043,156,15.0,Business Travel

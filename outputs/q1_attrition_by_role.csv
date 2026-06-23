@@ -1,0 +1,12 @@
+Department,JobRole,Total,Churned,AttritionRate,AvgIncome,AvgTenure,AvgSatisfaction,OvertimePct,RiskRankWithinDept
+Sales,Sales Representative,83,33,39.8,2626.0,2.9,2.74,28.9,1
+Research & Development,Laboratory Technician,259,62,23.9,3237.0,5.0,2.7,23.9,1
+Human Resources,Human Resources,52,12,23.1,4236.0,5.3,2.76,25.0,1
+Sales,Sales Executive,326,57,17.5,6924.0,7.5,2.73,28.8,2
+Research & Development,Research Scientist,292,47,16.1,3240.0,5.1,2.72,33.2,2
+Research & Development,Healthcare Representative,131,9,6.9,7529.0,8.4,2.74,28.2,3
+Research & Development,Manufacturing Director,145,10,6.9,7295.0,7.6,2.77,26.9,3
+Research & Development,Manager,54,3,5.6,17130.0,13.5,2.76,24.1,5
+Sales,Manager,37,2,5.4,16987.0,15.2,2.74,27.0,3
+Research & Development,Research Director,80,2,2.5,16034.0,10.9,2.69,28.7,6
+Human Resources,Manager,11,0,0.0,18089.0,16.3,2.84,36.4,2

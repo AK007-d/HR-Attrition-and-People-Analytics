@@ -1,0 +1,31 @@
+EmployeeNumber,Department,JobRole,Age,Gender,MonthlyIncome,YearsAtCompany,OverTime,SatisfactionScore,RiskTier,RiskScore,RiskRank,RiskRankInDept
+10,Research & Development,Laboratory Technician,59,Female,2670,1,Yes,1.75,High Risk,0.911,1,1
+1396,Sales,Sales Executive,32,Male,4078,3,Yes,2.0,High Risk,0.896,2,1
+1242,Research & Development,Research Director,42,Female,13191,1,Yes,2.0,High Risk,0.886,3,2
+1448,Research & Development,Research Scientist,41,Male,2127,4,Yes,2.0,High Risk,0.88,4,3
+1724,Research & Development,Manufacturing Director,40,Female,6516,1,Yes,2.0,High Risk,0.878,5,4
+390,Research & Development,Healthcare Representative,26,Male,4741,5,Yes,2.0,High Risk,0.875,6,5
+68,Sales,Sales Executive,44,Female,5454,4,Yes,2.0,High Risk,0.866,7,2
+2018,Sales,Sales Executive,25,Female,4907,5,Yes,2.0,High Risk,0.866,7,2
+214,Research & Development,Research Scientist,58,Female,3346,1,Yes,2.0,High Risk,0.863,9,6
+1669,Sales,Sales Executive,29,Male,4187,10,Yes,1.75,High Risk,0.863,9,4
+1674,Research & Development,Laboratory Technician,49,Female,2587,2,Yes,2.25,High Risk,0.856,11,7
+267,Research & Development,Research Scientist,37,Male,3564,8,Yes,1.5,High Risk,0.848,12,8
+284,Research & Development,Research Scientist,22,Male,2328,4,Yes,2.25,High Risk,0.848,12,8
+1202,Research & Development,Research Scientist,29,Female,2168,5,Yes,2.25,High Risk,0.846,14,10
+141,Research & Development,Research Director,50,Female,18172,8,Yes,1.5,High Risk,0.844,15,11
+846,Sales,Sales Executive,28,Female,4779,8,Yes,2.0,High Risk,0.844,15,5
+434,Research & Development,Research Scientist,27,Female,2478,4,Yes,2.25,High Risk,0.843,17,12
+1015,Research & Development,Research Director,30,Female,11416,8,Yes,2.0,High Risk,0.842,18,13
+939,Research & Development,Research Scientist,33,Male,2799,3,Yes,2.25,High Risk,0.84,19,14
+240,Sales,Sales Executive,45,Female,5006,5,Yes,2.25,High Risk,0.84,19,6
+518,Research & Development,Manufacturing Director,37,Male,4197,1,Yes,2.75,High Risk,0.839,21,15
+1244,Research & Development,Research Scientist,27,Male,2235,9,Yes,2.0,High Risk,0.836,22,16
+1837,Research & Development,Research Director,58,Male,15787,2,Yes,2.25,High Risk,0.835,23,17
+1605,Research & Development,Research Scientist,22,Female,2814,4,Yes,2.25,High Risk,0.832,24,18
+998,Research & Development,Healthcare Representative,33,Female,5488,6,Yes,2.25,High Risk,0.831,25,19
+382,Sales,Sales Executive,38,Female,5605,8,Yes,2.0,High Risk,0.831,25,7
+426,Research & Development,Research Scientist,31,Male,2695,2,Yes,2.5,High Risk,0.827,27,20
+1893,Research & Development,Research Scientist,26,Female,2933,1,Yes,2.5,High Risk,0.827,27,20
+380,Research & Development,Research Director,37,Female,13603,5,Yes,2.25,High Risk,0.826,29,22
+802,Research & Development,Research Scientist,37,Female,2782,5,Yes,2.25,High Risk,0.825,30,23
